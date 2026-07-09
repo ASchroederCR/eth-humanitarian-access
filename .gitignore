@@ -1,0 +1,10 @@
+# Large source data (available from HDX — see README) and intermediates
+cod_boundaries/
+health_facilities/
+*.zip
+*.gpkg
+.claude/
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
